@@ -31,7 +31,7 @@ separating genuine anomalies from noise.
 - 🎓 Applied Mathematics &amp; Computer Science undergraduate at **Amirkabir University of Technology**
 - 📊 Focused on **data analysis** — pricing, anomaly detection, and decision-ready reporting
 - 🌊 Experienced with **streaming and batch data platforms** built on Kafka and Spark
-- 🧑‍🏫 Teaching assistant for Advanced Programming; I care about clear, maintainable code
+- 🧑‍🏫 Former teaching assistant for Advanced Programming; I care about clear, maintainable code
 
 ## What I work on
 
@@ -82,8 +82,8 @@ a REST API with Swagger UI.
   Java/Spring, from server-side logic and APIs to frontend integration
 - **Product-minded** — experience shaping products as well as building them,
   which keeps my analysis tied to the decision it is meant to support
-- **Teaching** — teaching assistant for Advanced Programming, helping students
-  with problem solving and code quality
+- **Teaching** — former teaching assistant for Advanced Programming, helping
+  students with problem solving and code quality
 
 Also explored: rule-based automated trading, origin–destination matrix
 estimation and fleet-routing optimization, rate-limiter strategies
@@ -101,7 +101,7 @@ of the Titanic dataset.
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 **Data engineering**
 
@@ -118,7 +118,6 @@ of the Titanic dataset.
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 
 **Infrastructure &amp; observability**
 
