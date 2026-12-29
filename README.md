@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Data Analyst | Data Engineer | Backend &amp; DevOps</strong><br>
-  Applied Mathematics &amp; Computer Science at Amirkabir University of Technology · Tehran, Iran
+  Applied Mathematics &amp; Computer Science at Amirkabir University of Technology
 </p>
 
 <p align="center">
