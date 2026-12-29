@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Parsa Nasiri</h1>
 
 <p align="center">
-  <strong>Data Analyst · Data Engineering &amp; Backend Development</strong><br>
+  <strong>Data Analyst | Data Engineer | Backend &amp; DevOps</strong><br>
   Applied Mathematics &amp; Computer Science at Amirkabir University of Technology · Tehran, Iran
 </p>
 
